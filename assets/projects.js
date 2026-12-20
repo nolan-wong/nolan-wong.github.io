@@ -73,6 +73,7 @@ window.PROJECTS = [
     'Ran Ansys simulations of the rig and gear under load and found a safety factor of 3.'
   ],
   gallery: [
+    { src: 'assets/img/landing-gear/u-bolt-spec.jpg', caption: 'U-bolt spec sheet (standard U-bolt with 4 hex nuts) used to size the clamps by pipe size and max load', fit: 'contain' },
     { src: '', caption: 'Rig assembly in SolidWorks (add a screenshot)' },
     { src: '', caption: 'Ansys stress results (add a screenshot)' },
     { src: '', caption: 'Rig on the Smith machine (add a photo)' }
@@ -89,7 +90,7 @@ window.PROJECTS = [
     'The simulation results validated the design before physical testing.',
     'Add: results from testing on the Smith machine once they are in.'
   ],
-  links: []
+  links: [['U-bolt spec sheet (PDF)', 'assets/docs/U_Bolt_Spec_Fig137.pdf']]
 },
 {
   id: 'data-center-exergy',
