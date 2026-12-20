@@ -74,9 +74,7 @@ window.PROJECTS = [
   ],
   gallery: [
     { src: 'assets/img/landing-gear/smith-concept.jpg', caption: 'Concept rendering: the landing gear hangs from the middle of the Smith machine bar, and the bar and weights slide down the rails so the gear takes the load', fit: 'contain' },
-    { src: 'assets/img/landing-gear/rig-concept.jpg', caption: 'Concept rendering: the arm pivots on a pinned wall bracket, and the landing gear on the plate takes the load when the arm drops', fit: 'contain' },
     { src: 'assets/img/landing-gear/bar-attachment.jpg', caption: 'Smith machine bar attachment that holds the rig on the bar', fit: 'contain' },
-    { src: 'assets/img/landing-gear/plate-and-bar.jpg', caption: 'Custom plate and bar from the rig assembly', fit: 'contain' },
     { src: 'assets/img/landing-gear/routing-clamp.jpg', caption: 'Steel routing clamp (McMaster-Carr 9429T36) used in the rig', fit: 'contain' },
     { src: 'assets/img/landing-gear/u-bolt-spec.jpg', caption: 'U-bolt spec sheet (standard U-bolt with 4 hex nuts) used to size the clamps by pipe size and max load', fit: 'contain' },
     { src: '', caption: 'Ansys stress results (add a screenshot)' },
