@@ -6,7 +6,7 @@ var SITE = {
   name: 'Nolan Wong',
   email: 'nolan_wong@berkeley.edu',
   linkedin: 'https://www.linkedin.com/in/nolan-wong',   // paste your LinkedIn URL here, e.g. 'https://www.linkedin.com/in/your-name/'
-  github: 'https://github.com/Nolan-P2',
+  github: 'https://github.com/nolan-wong',
   resumePdf: 'assets/Nolan_Wong_Resume.pdf'   // put your resume PDF in the assets folder with this name
 };
 

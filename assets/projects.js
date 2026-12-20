@@ -129,7 +129,7 @@ window.PROJECTS = [
     'At 85 °C, reusing 80% of the heat delivered 4.26 kW of heat and 0.66 kW of useful exergy to the building; reusing all of it delivered 0.83 kW of exergy.',
     'Exergy destroyed rises in direct proportion to ambient temperature, about 16 to 18 W for every degree, so cooler sites waste less.'
   ],
-  links: [['MATLAB code on GitHub', 'https://github.com/Nolan-P2/Nolan-P2.github.io/tree/main/code/me40-data-center-exergy'], ['Live Script (PDF)', 'assets/docs/ME40_Data_Center_Exergy_Live_Script.pdf']]
+  links: [['MATLAB code on GitHub', 'https://github.com/nolan-wong/nolan-wong.github.io/tree/main/code/me40-data-center-exergy'], ['Live Script (PDF)', 'assets/docs/ME40_Data_Center_Exergy_Live_Script.pdf']]
 },
 {
   id: 'air-fryer-cad',
@@ -224,6 +224,6 @@ window.PROJECTS = [
     'With one heat source, the solution converged in 518 iterations.',
     'The animation shows heat spreading from the source until the plate settles.'
   ],
-  links: [['Code on GitHub', 'https://github.com/Nolan-P2/heat-conduction-simulator']]
+  links: [['Code on GitHub', 'https://github.com/nolan-wong/heat-conduction-simulator']]
 }
 ];

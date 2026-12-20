@@ -8,7 +8,7 @@ Data centers turn almost all of their electricity into heat, and most of that he
 1. How does chip operating temperature change the exergy destroyed in a liquid-cooled GPU server?
 2. How much useful exergy can be recovered by cooling with hot water (like IBM's Aquasar) and reusing the heat to warm a building?
 
-Project page: https://nolan-p2.github.io/project.html?p=data-center-exergy
+Project page: https://nolan-wong.github.io/project.html?p=data-center-exergy
 
 ## Files
 
