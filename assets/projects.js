@@ -66,15 +66,17 @@ window.PROJECTS = [
   summary: 'A rig that clamps the team’s landing gear to a Smith machine so we can measure how much load the gear can take.',
   headline: 'Validated in Ansys with a safety factor of 3 before testing',
   tags: ['SolidWorks', 'Ansys', 'Hand Calculations', 'T-Slot Framing'],
-  cover: '',
+  cover: 'assets/img/landing-gear/bar-attachment.jpg',
   card: [
     'Calculated the landing impact force by hand to set a requirement: hold at least 35 to 60 lb.',
     'Modeled the rig in SolidWorks from T-slot framing, a custom plate and bar, and U-bolt clamps.',
     'Ran Ansys simulations of the rig and gear under load and found a safety factor of 3.'
   ],
   gallery: [
+    { src: 'assets/img/landing-gear/bar-attachment.jpg', caption: 'Smith machine bar attachment that holds the rig on the bar', fit: 'contain' },
+    { src: 'assets/img/landing-gear/plate-and-bar.jpg', caption: 'Custom plate and bar from the rig assembly', fit: 'contain' },
+    { src: 'assets/img/landing-gear/routing-clamp.jpg', caption: 'Steel routing clamp (McMaster-Carr 9429T36) used in the rig', fit: 'contain' },
     { src: 'assets/img/landing-gear/u-bolt-spec.jpg', caption: 'U-bolt spec sheet (standard U-bolt with 4 hex nuts) used to size the clamps by pipe size and max load', fit: 'contain' },
-    { src: '', caption: 'Rig assembly in SolidWorks (add a screenshot)' },
     { src: '', caption: 'Ansys stress results (add a screenshot)' },
     { src: '', caption: 'Rig on the Smith machine (add a photo)' }
   ],
