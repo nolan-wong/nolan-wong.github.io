@@ -200,7 +200,7 @@ window.PROJECTS = [
 {
   id: 'heat-distribution-plate',
   title: 'Heat Distribution in a Plate',
-  meta: 'ENGN 38 project with Wilson Leung, December 2025',
+  meta: '',
   summary: 'A MATLAB program that finds and animates the steady-state temperature across a 10 × 10 plate with a finite-difference averaging method.',
   headline: 'Converged in 518 iterations to within 0.01 °C',
   tags: ['MATLAB', 'Numerical Methods', 'Simulation'],
