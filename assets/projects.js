@@ -107,7 +107,8 @@ window.PROJECTS = [
   gallery: [
     { src: 'assets/img/exergy/chip-sweep.jpg', caption: 'Exergy destroyed in the chip and cold plate falls as chip temperature rises', fit: 'contain' },
     { src: 'assets/img/exergy/heat-reuse.jpg', caption: 'Useful exergy sent to a building for different shares of heat reused', fit: 'contain' },
-    { src: 'assets/img/exergy/chip-sweep-v1.jpg', caption: 'Earlier run of the chip temperature sweep', fit: 'contain' }
+    { src: 'assets/img/exergy/chip-sweep-v1.jpg', caption: 'Earlier run of the chip temperature sweep', fit: 'contain' },
+    { src: 'assets/img/exergy/live-script.jpg', caption: 'First page of the MATLAB Live Script (full PDF linked below)', fit: 'contain' }
   ],
   design: [
     'Set up the problem: data centers turn almost all their electricity into heat and throw most of it away.',
@@ -123,7 +124,7 @@ window.PROJECTS = [
     'With all the heat reused, about 0.75 kW of useful exergy reached the building at 85 °C.',
     'Exergy destroyed rises in direct proportion to ambient temperature, so cooler sites waste less.'
   ],
-  links: []
+  links: [['MATLAB code on GitHub', 'https://github.com/Nolan-P2/Nolan-P2.github.io/tree/main/code/me40-data-center-exergy'], ['Live Script (PDF)', 'assets/docs/ME40_Data_Center_Exergy_Live_Script.pdf']]
 },
 {
   id: 'air-fryer-cad',
