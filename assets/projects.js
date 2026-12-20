@@ -24,7 +24,7 @@ window.PROJECTS = [
 {
   id: 'smart-pet-door',
   title: 'Smart Pet Door',
-  meta: 'ME 100 final project with Angel Sanchez Llamas, Fall 2026',
+  meta: 'ME 100 final project with Angel Sanchez Llamas, Oct to Dec 2026',
   summary: 'A sliding pet door that opens only when the pet’s collar and an animal are both at the door, logs every trip in or out, and sends updates to the owner’s phone.',
   headline: 'Opens only for the right pet and logs every trip in or out',
   tags: ['MicroPython', 'ESP32', 'SolidWorks', '3D Printing', 'Blynk IoT'],
@@ -62,47 +62,47 @@ window.PROJECTS = [
 {
   id: 'landing-gear-test-rig',
   title: 'Landing Gear Test Rig',
-  meta: 'Cal Aero SAE, Mechanical Structures team, Fall 2026',
-  summary: 'A modular rig built from T-slot framing to hold the team’s landing gear and test the loads it takes.',
-  headline: 'Picked the design the team could actually build on schedule',
-  tags: ['SolidWorks', 'T-Slot Framing', 'Design Selection'],
+  meta: 'Cal Aero SAE, Mechanical Structures team, Aug 2026 to present',
+  summary: 'A rig that clamps the team’s landing gear to a Smith machine so we can measure how much load the gear can take.',
+  headline: 'Validated in Ansys with a safety factor of 3 before testing',
+  tags: ['SolidWorks', 'Ansys', 'Hand Calculations', 'T-Slot Framing'],
   cover: '',
   card: [
-    'Designed the rig assembly in SolidWorks from T-slot framing, a custom plate and bar, and off-the-shelf fasteners.',
-    'Compared teammates’ designs on cost, build time and how easy they were to manufacture.',
-    'Chose the easier-to-build design even though it cost more, because manufacturing was the limiting factor.'
+    'Calculated the landing impact force by hand to set a requirement: hold at least 35 to 60 lb.',
+    'Modeled the rig in SolidWorks from T-slot framing, a custom plate and bar, and U-bolt clamps.',
+    'Ran Ansys simulations of the rig and gear under load and found a safety factor of 3.'
   ],
   gallery: [
     { src: '', caption: 'Rig assembly in SolidWorks (add a screenshot)' },
-    { src: '', caption: 'Plate and bar detail (add a screenshot)' },
-    { src: '', caption: 'Built rig or drawing sheet (add a photo)' }
+    { src: '', caption: 'Ansys stress results (add a screenshot)' },
+    { src: '', caption: 'Rig on the Smith machine (add a photo)' }
   ],
   design: [
-    'Laid out the frame from T-slot extrusions joined with corner brackets, so the rig can be taken apart and changed for new gear designs.',
-    'Modeled a custom plate and bar to hold the landing gear, and used routing clamps and U-bolts sized from the supplier’s load tables.',
-    'Compared the team’s design options on cost, build time and manufacturing feasibility.',
-    'Kept both teammates involved after the decision so their ideas carried into the final design.',
-    'Add: the loads the rig applies and how you checked the rig against them.'
+    'Calculated the impact force of a landing by hand, which set the requirement that the rig hold at least 35 to 60 lb.',
+    'Designed the rig to clamp the landing gear to a Smith machine bar, so the machine’s weights apply a known load.',
+    'Built the frame from T-slot extrusions and corner brackets so it can be taken apart and reused for new gear designs, with a custom plate and bar and U-bolts sized from the supplier’s load tables.',
+    'Compared teammates’ designs on cost, build time and how easy they were to manufacture, and chose the easier-to-build design because manufacturing was the limiting factor.',
+    'Compared materials and picked ones suited to the loads before simulating.'
   ],
   outcome: [
-    'Picked the design that was easier to manufacture, which kept the rig on schedule.',
-    'Add: what the rig has tested so far, and any numbers (loads, deflection, weight).',
-    'Add: what you would change in the next version.'
+    'Ansys simulations of the rig and landing gear under load showed a safety factor of 3.',
+    'The simulation results validated the design before physical testing.',
+    'Add: results from testing on the Smith machine once they are in.'
   ],
   links: []
 },
 {
   id: 'data-center-exergy',
   title: 'Exergy Analysis of a Liquid-Cooled Data Center',
-  meta: 'ME 40 final project with Boyi Hu and Deetya Srivatsavaya, Fall 2026',
+  meta: 'ME 40 final project with Boyi Hu and Deetya Srivatsavaya, Aug to Dec 2026',
   summary: 'A MATLAB model of how chip temperature changes the exergy destroyed in a liquid-cooled GPU server, and how much can be saved by cooling with hot water and reusing the heat.',
   headline: 'About 15% less exergy destroyed when chips run at 85 °C instead of 35 °C',
   tags: ['MATLAB', 'Thermodynamics', 'Exergy Analysis'],
   cover: 'assets/img/exergy/chip-sweep.jpg',
   card: [
-    'Modeled single-phase water cold plates with energy, entropy and exergy balances, using water properties from Table A-4.',
-    'Swept chip temperature from 35 °C to 85 °C and ambient temperature from 0 °C to 35 °C.',
-    'Modeled IBM Aquasar-style hot-water cooling with 25–100% of the heat reused to heat a building.'
+    'Led modeling on a 3-person team: a MATLAB exergy model of a liquid-cooled 8-GPU server (5.6 kW).',
+    'Checked every run with 7 automated second-law checks, then swept chip and ambient temperature.',
+    'Showed that 85 °C chips allow about 4 kW of waste heat to be reused for building heating.'
   ],
   gallery: [
     { src: 'assets/img/exergy/chip-sweep.jpg', caption: 'Exergy destroyed in the chip and cold plate falls as chip temperature rises', fit: 'contain' },
@@ -111,14 +111,15 @@ window.PROJECTS = [
   ],
   design: [
     'Set up the problem: data centers turn almost all their electricity into heat and throw most of it away.',
+    'Led modeling on a team of 3 and built the model of a liquid-cooled 8-GPU server (5.6 kW) from control-volume energy and exergy balances.',
     'Split the model into four MATLAB files: inputs, the exergy model, balance checks, and tables and plots, all run from one Live Script.',
-    'Assumed steady flow, a uniform chip temperature and compressed-liquid water, and checked that every destruction term equals T₀·S_gen.',
+    'Assumed steady flow, a uniform chip temperature and compressed-liquid water, and validated every run with 7 automated second-law checks.',
     'Wrote a sweep helper that reruns the model for one changing input at a time.',
     'Compared four candidate sites in the continental US for the hot-water and heat reuse design.'
   ],
   outcome: [
     'Raising chip temperature from 35 °C to 85 °C cut exergy destroyed in the chip and cold plate from about 5.3 kW to 4.5 kW (about 15% less).',
-    'The outlet water reaches the 45 °C a building can use once chips run at about 60 °C.',
+    'The outlet water reaches the 45 °C a building can use once chips run at about 60 °C. At 85 °C, about 4 kW of waste heat can be reused for building heating.',
     'With all the heat reused, about 0.75 kW of useful exergy reached the building at 85 °C.',
     'Exergy destroyed rises in direct proportion to ambient temperature, so cooler sites waste less.'
   ],
@@ -162,31 +163,33 @@ window.PROJECTS = [
   id: 'sfo-fitness-center-piping',
   title: 'Plumbing Design for an Airport Fitness Center',
   meta: 'Mechanical Engineering Intern, San Francisco International Airport, Summer 2026',
-  summary: 'Sized and routed the domestic water and sanitary waste piping for a new fitness center on SFO’s West Campus. My design went into the final mechanical drawing set.',
-  headline: 'Design used in the final mechanical drawing set',
+  summary: 'Designed and sized the domestic cold water, hot water and sanitary waste piping for the toilet rooms of a new fitness center on SFO’s West Campus. My Revit sheets went into the 100% design development set.',
+  headline: 'Cut total pipe length by 25%; sheets used in the final drawing set',
   tags: ['Revit', 'Pipe Sizing', 'Plumbing Design'],
-  cover: '',
+  cover: 'assets/img/sfo/water-detail.jpg',
   card: [
-    'Found the water flow for every fixture and added up the flow on each branch.',
-    'Sized the cold water, hot water and sanitary waste pipes to those flows.',
-    'Routed the piping in Revit around architectural conflicts and cut pipe length by 25%.'
+    'Found the water demand for every fixture and added up the flow on each branch.',
+    'Sized the cold water, hot water, hot water return and sanitary waste piping to those flows.',
+    'Routed the piping in Revit around architectural elements, cutting total pipe length by 25%.'
   ],
   gallery: [
-    { src: '', caption: 'Piping plan (add an image once SFO approves sharing it)' },
-    { src: '', caption: 'Pipe sizing detail (add an image)' },
-    { src: '', caption: 'Site or field photo (add a photo)' }
+    { src: 'assets/img/sfo/water-detail.jpg', caption: 'Cold water (blue), hot water (red) and hot water return (green) through the restrooms', fit: 'contain' },
+    { src: 'assets/img/sfo/waste-detail.jpg', caption: 'Sanitary waste and vent piping through the same restrooms', fit: 'contain' },
+    { src: 'assets/img/sfo/water-sheet.jpg', caption: 'Sheet P2.1.1: enlarged plan, domestic cold and hot water', fit: 'contain' },
+    { src: 'assets/img/sfo/waste-sheet.jpg', caption: 'Sheet P2.1.2: enlarged plan, waste and vent', fit: 'contain' }
   ],
   design: [
-    'Found the water flow for each fixture: lavatories, water closets, urinals, showers and floor drains.',
-    'Added up the flow on each branch and sized the cold water, hot water and sanitary waste pipes to match.',
-    'Routed the piping in Revit around architectural conflicts.'
+    'Found the water flow for each fixture: lavatories, water closets, urinals, showers, floor drains, the mop sink and the drinking fountain.',
+    'Added up the flow on each branch and sized the pipes to keep the flow where it should be: 2 in cold water, 1-1/2 in hot water and 1/2 in hot water return at the main runs.',
+    'Routed the piping in Revit around walls, footings and other architectural elements.',
+    'Added trap primers, water hammer arrestors and a shut-off valve on every branch, and tied the waste into the existing 4 in line with a 4 in vent through the roof.',
+    'Routed a 3/4 in condensate line to the mop sink with a 2 in air gap and 1/8 in per foot slope.'
   ],
   outcome: [
-    'The design was used in the final mechanical drawing set for the project.',
     'Cut total pipe length by 25% compared with the first layout.',
-    'Add: anything else the team said about the design.'
+    'Both sheets (P2.1.1 and P2.1.2) went into the 100% design development set issued August 11, 2026.'
   ],
-  links: []
+  links: [['Cold and hot water sheet (PDF)', 'assets/docs/SFO_Fitness_Center_DCW_DHW_Piping.pdf'], ['Waste and vent sheet (PDF)', 'assets/docs/SFO_Fitness_Center_Sanitary_Waste_Piping.pdf']]
 },
 {
   id: 'heat-distribution-plate',
