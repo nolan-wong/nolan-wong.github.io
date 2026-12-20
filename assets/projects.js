@@ -107,6 +107,7 @@ window.PROJECTS = [
   gallery: [
     { src: 'assets/img/exergy/chip-sweep.jpg', caption: 'Exergy destroyed in the chip and cold plate falls as chip temperature rises', fit: 'contain' },
     { src: 'assets/img/exergy/heat-reuse.jpg', caption: 'Useful exergy sent to a building for different shares of heat reused', fit: 'contain' },
+    { src: 'assets/img/exergy/water-exergy.jpg', caption: 'Exergy carried away by the outlet water rises with chip temperature', fit: 'contain' },
     { src: 'assets/img/exergy/chip-sweep-v1.jpg', caption: 'Earlier run of the chip temperature sweep', fit: 'contain' },
     { src: 'assets/img/exergy/live-script.jpg', caption: 'First page of the MATLAB Live Script (full PDF linked below)', fit: 'contain' }
   ],
@@ -119,10 +120,11 @@ window.PROJECTS = [
     'Compared four candidate sites in the continental US for the hot-water and heat reuse design.'
   ],
   outcome: [
-    'Raising chip temperature from 35 °C to 85 °C cut exergy destroyed in the chip and cold plate from about 5.3 kW to 4.5 kW (about 15% less).',
-    'The outlet water reaches the 45 °C a building can use once chips run at about 60 °C. At 85 °C, about 4 kW of waste heat can be reused for building heating.',
-    'With all the heat reused, about 0.75 kW of useful exergy reached the building at 85 °C.',
-    'Exergy destroyed rises in direct proportion to ambient temperature, so cooler sites waste less.'
+    'All 7 automated energy, entropy and exergy checks passed for both the baseline and the hot-water case.',
+    'Raising chip temperature from 35 °C to 85 °C cut exergy destroyed in the chip and cold plate from 5.27 kW to 4.49 kW (14.8% less).',
+    'The outlet water reaches the 45 °C a building can use once chips run at about 60 °C.',
+    'At 85 °C, reusing 80% of the heat delivered 4.26 kW of heat and 0.66 kW of useful exergy to the building; reusing all of it delivered 0.83 kW of exergy.',
+    'Exergy destroyed rises in direct proportion to ambient temperature, about 16 to 18 W for every degree, so cooler sites waste less.'
   ],
   links: [['MATLAB code on GitHub', 'https://github.com/Nolan-P2/Nolan-P2.github.io/tree/main/code/me40-data-center-exergy'], ['Live Script (PDF)', 'assets/docs/ME40_Data_Center_Exergy_Live_Script.pdf']]
 },

@@ -34,5 +34,7 @@ Open `main_data_center_exergy.mlx` in MATLAB with all four `.m` files in the sam
 
 ## Results
 
-- Raising chip temperature from 35 °C to 85 °C cuts exergy destroyed in the chip and cold plate by about 15%.
-- Once chips run hot enough for the outlet water to reach 45 °C, the heat can be reused for building heating; at 85 °C about 4 kW of waste heat can be reused.
+- All 7 checks pass for both the baseline (30 °C inlet, 50 °C chip) and the hot-water case (60 °C inlet, 80 °C chip).
+- Raising chip temperature from 35 °C to 85 °C cuts exergy destroyed in the chip and cold plate from 5.27 kW to 4.49 kW (14.8% less).
+- Once the outlet water reaches 45 °C (chips at about 60 °C), the heat can go to a building. At 85 °C, reusing 80% of the heat delivers 4.26 kW of heat and 0.66 kW of exergy; reusing all of it delivers 0.83 kW of exergy.
+- Exergy destroyed rises linearly with ambient temperature, at about 16 to 18 W per degree depending on the inlet water temperature.
