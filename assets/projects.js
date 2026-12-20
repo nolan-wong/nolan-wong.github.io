@@ -73,7 +73,7 @@ window.PROJECTS = [
     'Ran Ansys simulations of the rig and gear under load and found a safety factor of 3.'
   ],
   gallery: [
-    { src: 'assets/img/landing-gear/smith-concept.jpg', caption: 'Concept rendering: the landing gear hangs from the middle of the Smith machine bar, and the bar and weights slide down the rails so the gear takes the load', fit: 'contain' },
+    { src: 'assets/img/landing-gear/smith-concept.jpg', caption: 'Concept: the landing gear hangs from the middle of the Smith machine bar, and the bar and weights slide down the rails so the gear takes the load', fit: 'contain' },
     { src: 'assets/img/landing-gear/bar-attachment.jpg', caption: 'Smith machine bar attachment that holds the rig on the bar', fit: 'contain' },
     { src: 'assets/img/landing-gear/routing-clamp.jpg', caption: 'Steel routing clamp (McMaster-Carr 9429T36) used in the rig', fit: 'contain' },
     { src: 'assets/img/landing-gear/u-bolt-spec.jpg', caption: 'U-bolt spec sheet (standard U-bolt with 4 hex nuts) used to size the clamps by pipe size and max load', fit: 'contain' },
