@@ -24,7 +24,7 @@ window.PROJECTS = [
 {
   id: 'smart-pet-door',
   title: 'Smart Pet Door',
-  meta: 'ME 100 final project with Angel Sanchez Llamas, Oct to Dec 2026',
+  meta: '',
   summary: 'A sliding pet door that opens only when the pet’s collar and an animal are both at the door, logs every trip in or out, and sends updates to the owner’s phone.',
   headline: 'Opens only for the right pet and logs every trip in or out',
   tags: ['MicroPython', 'ESP32', 'SolidWorks', '3D Printing', 'Blynk IoT'],
@@ -94,7 +94,7 @@ window.PROJECTS = [
 {
   id: 'data-center-exergy',
   title: 'Exergy Analysis of a Liquid-Cooled Data Center',
-  meta: 'ME 40 final project with Boyi Hu and Deetya Srivatsavaya, Aug to Dec 2026',
+  meta: '',
   summary: 'A MATLAB model of how chip temperature changes the exergy destroyed in a liquid-cooled GPU server, and how much can be saved by cooling with hot water and reusing the heat.',
   headline: 'About 15% less exergy destroyed when chips run at 85 °C instead of 35 °C',
   tags: ['MATLAB', 'Thermodynamics', 'Exergy Analysis'],

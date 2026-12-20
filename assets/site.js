@@ -80,7 +80,7 @@ var SITE = {
     cards.innerHTML = P.map(function (p) {
       var url = 'project.html?p=' + p.id;
       return '<article class="pcard rv"><a class="ph' + (coverFit(p) ? ' contain' : '') + '" href="' + url + '">' + cover(p, 'Add a cover photo') + '</a>' +
-        '<div class="body"><h3><a href="' + url + '">' + esc(p.title) + '</a></h3><div class="meta">' + esc(p.meta) + '</div>' +
+        '<div class="body"><h3><a href="' + url + '">' + esc(p.title) + '</a></h3>' + (p.meta ? '<div class="meta">' + esc(p.meta) + '</div>' : '') +
         '<p class="head">' + esc(p.headline) + '</p><ul>' + p.card.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' +
         '<a class="more" href="' + url + '">View design process and outcome →</a></div></article>';
     }).join('');
@@ -104,7 +104,7 @@ var SITE = {
     var prev = P[(i - 1 + P.length) % P.length], next = P[(i + 1) % P.length];
     detail.innerHTML =
       '<a class="back" href="projects.html">← All projects</a>' +
-      '<h1>' + esc(p.title) + '</h1><div class="meta">' + esc(p.meta) + '</div>' +
+      '<h1>' + esc(p.title) + '</h1>' + (p.meta ? '<div class="meta">' + esc(p.meta) + '</div>' : '') +
       '<p class="sum">' + esc(p.summary) + '</p>' +
       '<ul class="tags">' + p.tags.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' +
       '<div class="gal">' + p.gallery.filter(function (g) { return g.src || LOCAL; }).map(function (g, k) {
