@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Resume | Nolan Wong</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body data-page="resume">
+<div id="header"></div>
+<main>
+  <div class="hero"><div class="wrap"><h1>Resume</h1><p>Mechanical engineering student at UC Berkeley, focused on aerospace. Looking for Summer 2027 internships.</p>
+  <div class="btns" style="margin-top:22px" id="contact-btns"></div></div></div>
+  <section><div class="wrap rgrid">
+    <div>
+      <div class="rblock rv"><h2>Education</h2>
+        <div class="ritem"><div class="row"><b>University of California, Berkeley</b><span class="when">Expected May 2028</span></div><div class="org">B.S. Mechanical Engineering, Aerospace concentration</div></div>
+        <div class="ritem"><div class="row"><b>City College of San Francisco</b><span class="when"></span></div><div class="org">Transferred to UC Berkeley</div></div>
+      </div>
+      <div class="rblock rv"><h2>Experience</h2><div class="ritem"><div class="row"><b>Mechanical Engineering Intern</b><span class="when">May – Aug 2026</span></div><div class="org">San Francisco International Airport</div><ul><li>Designed domestic water and sanitary waste piping in Revit for a new fitness center, cutting pipe length by 25%; the design went into the final mechanical drawing set.</li><li>Calculated airflow (CFM) for air handling units using GIS data.</li><li>Built a Bluebeam index of 500+ building assets and collected field data.</li></ul></div><div class="ritem"><div class="row"><b>Student Consultant, Electrical</b><span class="when">Mar – May 2026</span></div><div class="org">Build Fellowship (Open Avenues)</div><ul><li>Worked on UPS design, an oil and gas EPC simulation and single-line diagrams.</li></ul></div><div class="ritem"><div class="row"><b>Founder and President</b><span class="when">Aug 2025 – May 2026</span></div><div class="org">PeerRams, City College of San Francisco</div><ul><li>Founded a peer mentorship program for first-year and first-generation students: 50 mentees, 15 mentors and a 12-person officer team.</li></ul></div><div class="ritem"><div class="row"><b>Peer Mentor</b><span class="when">Aug 2025 – May 2026</span></div><div class="org">CCSF Metro Transfer Program</div><ul><li>Helped run 4+ events and the program’s resource center.</li></ul></div><div class="ritem"><div class="row"><b>Summer Bridge Engineering Pre-Apprentice</b><span class="when">Jun – Jul 2025</span></div><div class="org">Growth Sector</div><ul><li>Led a team of 3 to build an Arduino robot that crossed a model bridge; modeled a 4 ft bridge in Revit and Civil 3D.</li></ul></div><div class="ritem"><div class="row"><b>Student Consultant, HVAC</b><span class="when">Feb – Apr 2025</span></div><div class="org">Build Fellowship (Open Avenues)</div><ul><li>Read blueprints, reviewed RFPs and ran bill-of-materials cost reviews.</li></ul></div><div class="ritem"><div class="row"><b>Tutor</b><span class="when">Apr 2024 – Aug 2025</span></div><div class="org">Star Kids Learning Center; Kumon</div></div></div>
+      <div class="rblock rv"><h2>Clubs and leadership</h2><div class="ritem"><div class="row"><b>Mechanical Structures Member</b><span class="when">Aug 2026 – Present</span></div><div class="org">Aerospace SAE (Cal Aero)</div><ul><li>Designing landing gear for a miniature plane and a modular landing gear test rig in SolidWorks.</li></ul></div><div class="ritem"><div class="row"><b>Mechanical Member</b><span class="when">Aug 2026 – Present</span></div><div class="org">UAVs@Berkeley</div><ul><li>Structural analysis of a quadcopter frame in Ansys.</li></ul></div><div class="ritem"><div class="row"><b>Member</b><span class="when"></span></div><div class="org">Theta Tau, professional engineering fraternity</div></div></div>
+    </div>
+    <aside class="side rv">
+      <div class="rblock"><h2>Skills</h2><ul class="skills"><li>SolidWorks</li><li>Onshape</li><li>Revit</li><li>AutoCAD</li><li>Civil 3D</li><li>Bluebeam</li><li>Ansys</li><li>MATLAB</li><li>Python</li><li>MicroPython</li><li>Arduino</li><li>ESP32</li><li>3D Printing</li></ul></div>
+      <div class="rblock"><h2>Projects</h2><div id="rproj"></div></div>
+    </aside>
+  </div></section>
+</main>
+<div id="footer"></div>
+<script src="assets/projects.js"></script>
+<script src="assets/site.js"></script>
+<script>document.getElementById('rproj').innerHTML=PROJECTS.map(function(p){return '<div class="ritem"><a class="more" href="project.html?p='+p.id+'">'+p.title+'</a><div class="org">'+p.headline+'</div></div>'}).join('')</script>
+</body>
+</html>
