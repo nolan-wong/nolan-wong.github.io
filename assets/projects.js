@@ -64,13 +64,13 @@ window.PROJECTS = [
   title: 'Landing Gear Test Rig',
   meta: 'Cal Aero SAE, Mechanical Structures team, Aug 2026 to present',
   summary: 'A rig that clamps the team’s landing gear to a Smith machine so we can measure how much load the gear can take.',
-  headline: 'Validated in Ansys with a safety factor of 3 before testing',
+  headline: 'Held 47 lb in testing, within 5% of the Ansys prediction',
   tags: ['SolidWorks', 'Ansys', 'Hand Calculations', 'T-Slot Framing'],
   cover: 'assets/img/landing-gear/smith-concept.jpg',
   card: [
     'Calculated the landing impact force by hand to set a requirement: hold at least 35 to 60 lb.',
     'Modeled the rig in SolidWorks from T-slot framing, a custom plate and bar, and U-bolt clamps.',
-    'Ran Ansys simulations of the rig and gear under load and found a safety factor of 3.'
+    'Ran Ansys simulations of the rig and gear under load and found a safety factor of at least 2.8.'
   ],
   gallery: [
     { src: 'assets/img/landing-gear/smith-concept.jpg', caption: 'Concept: the landing gear hangs from the middle of the Smith machine bar, and the bar and weights slide down the rails so the gear takes the load', fit: 'contain' },
@@ -88,9 +88,10 @@ window.PROJECTS = [
     'Compared materials and picked ones suited to the loads before simulating.'
   ],
   outcome: [
-    'Ansys simulations of the rig and landing gear under load showed a safety factor of 3.',
-    'The simulation results validated the design before physical testing.',
-    'Add: results from testing on the Smith machine once they are in.'
+    'Ansys simulations of the rig and landing gear under load showed a safety factor of at least 2.8.',
+    'Held about 47 lb on the Smith machine, above the 35 lb minimum requirement.',
+    'Deflected 0.8 in under 38 lb, a stiffness of about 48 lb/in, and returned to its original shape with no permanent deformation.',
+    'Measured deflection was within 5% of the Ansys prediction, validating the simulation model before further testing.'
   ],
   links: [['U-bolt spec sheet (PDF)', 'assets/docs/U_Bolt_Spec_Fig137.pdf']]
 },
