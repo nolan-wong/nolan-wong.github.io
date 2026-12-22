@@ -170,7 +170,7 @@ window.PROJECTS = [
   id: 'sfo-fitness-center-piping',
   title: 'Plumbing Design for an Airport Fitness Center',
   meta: 'Mechanical Engineering Intern, San Francisco International Airport, Summer 2026',
-  summary: 'Designed and sized the domestic cold water, hot water and sanitary waste piping for the toilet rooms of a new fitness center on SFO’s West Campus. My Revit sheets went into the 100% design development set.',
+  summary: 'Designed and sized the domestic cold water, hot water and sanitary waste piping for the toilet rooms of a new fitness center on SFO’s West Campus. My Revit sheets went into the design development set.',
   headline: 'Cut total pipe length by 25%; sheets used in the final drawing set',
   tags: ['Revit', 'Pipe Sizing', 'Plumbing Design'],
   cover: 'assets/img/sfo/water-detail.jpg',
@@ -193,7 +193,7 @@ window.PROJECTS = [
   ],
   outcome: [
     'Cut total pipe length by 25% compared with the first layout.',
-    'Both sheets (P2.1.1 and P2.1.2) went into the 100% design development set.'
+    'Both sheets (P2.1.1 and P2.1.2) went into the design development set.'
   ],
   links: [['Cold and hot water sheet (PDF)', 'assets/docs/SFO_Fitness_Center_DCW_DHW_Piping.pdf'], ['Waste and vent sheet (PDF)', 'assets/docs/SFO_Fitness_Center_Sanitary_Waste_Piping.pdf']]
 },
