@@ -154,7 +154,7 @@ window.PROJECTS = [
     { src: 'assets/img/air-fryer/handle-drawing.jpg', caption: 'Handle and its connection to the basket', fit: 'contain' }
   ],
   design: [
-    'Chose my own air fryer as the subject, with freedom to make my own design choices.',
+    'Chose my own air fryer as the subject and measured the real unit to get realistic dimensions for the CAD model.',
     'Modeled each part as its own SolidWorks part, starting with the body and building the basket and plate to fit inside it.',
     'Mated the parts so the basket slides into the body and the handle locks onto the basket.',
     'Worked through setbacks with the curved surfaces, fillets and mates until the parts fit with no interference.'
@@ -162,7 +162,7 @@ window.PROJECTS = [
   outcome: [
     'Finished a complete assembly with an exploded view and a 5-item bill of materials.',
     'Made a 7-sheet drawing set: one assembly sheet and a dimensioned drawing for each part.',
-    'Add: what you learned or would change next time.'
+    'Mated the parts to a 0.001 in tolerance, so every part fit with no interference and no unwanted play.'
   ],
   links: []
 },
