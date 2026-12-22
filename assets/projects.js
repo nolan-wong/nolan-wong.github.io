@@ -40,7 +40,7 @@ window.PROJECTS = [
     { src: 'assets/img/pet-door/collar.jpg', caption: 'Collar ESP32 in its 3D-printed case, tested on a stand-in pet' },
     { src: 'assets/img/pet-door/belt-drive.jpg', caption: 'Belt-drive layout: NEMA 17, GT2 belt and V-slot gantry plate', fit: 'contain' },
     { src: 'assets/img/pet-door/perfboard.jpg', caption: 'Perfboard layout for the door controller', fit: 'contain' },
-    { src: 'assets/img/pet-door/breadboard.jpg', caption: 'Early breadboard test of the sensors and stepper driver' }
+    { src: 'assets/img/pet-door/report-preview.jpg', caption: 'ME 100 project report: The Smart Pet Door (full PDF linked below)', fit: 'contain' }
   ],
   design: [
     'Researched pet sitters, flap doors and microchip doors, and found none that combines secure access, remote monitoring and a record of where the pet is.',
@@ -57,7 +57,7 @@ window.PROJECTS = [
     'We fixed noisy RSSI and false ultrasonic readings with moving averages, and fixed a bad sensor baseline by letting the door settle at startup.',
     'Demonstrated the complete system, from pet detection to owner notification, to a panel of engineering faculty.'
   ],
-  links: [['MicroPython code on GitHub', 'https://github.com/AngelLlamas/ME100-Smart-Pet-Door']]
+  links: [['MicroPython code on GitHub', 'https://github.com/AngelLlamas/ME100-Smart-Pet-Door'], ['Project report (PDF)', 'assets/docs/ME100_Smart_Pet_Door_Report.pdf'], ['Project video (YouTube)', 'https://youtu.be/xj35j-ZEvcM']]
 },
 {
   id: 'landing-gear-test-rig',
