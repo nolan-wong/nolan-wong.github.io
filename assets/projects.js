@@ -189,12 +189,11 @@ window.PROJECTS = [
     'Found the water flow for each fixture: lavatories, water closets, urinals, showers, floor drains, the mop sink and the drinking fountain.',
     'Added up the flow on each branch and sized the pipes to keep the flow where it should be: 2 in cold water, 1-1/2 in hot water and 1/2 in hot water return at the main runs.',
     'Routed the piping in Revit around walls, footings and other architectural elements.',
-    'Added trap primers, water hammer arrestors and a shut-off valve on every branch, and tied the waste into the existing 4 in line with a 4 in vent through the roof.',
     'Routed a 3/4 in condensate line to the mop sink with a 2 in air gap and 1/8 in per foot slope.'
   ],
   outcome: [
     'Cut total pipe length by 25% compared with the first layout.',
-    'Both sheets (P2.1.1 and P2.1.2) went into the 100% design development set issued August 11, 2026.'
+    'Both sheets (P2.1.1 and P2.1.2) went into the 100% design development set.'
   ],
   links: [['Cold and hot water sheet (PDF)', 'assets/docs/SFO_Fitness_Center_DCW_DHW_Piping.pdf'], ['Waste and vent sheet (PDF)', 'assets/docs/SFO_Fitness_Center_Sanitary_Waste_Piping.pdf']]
 },
