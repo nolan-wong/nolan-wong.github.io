@@ -52,10 +52,10 @@ window.PROJECTS = [
   ],
   outcome: [
     'The door opened only with the collar present and an animal detected, and logged each trip as in or out.',
-    'It detected the pet about 1–1.5 ft from the door, with the collar sending its ID 10 times a second. The panel took about 8 s to slide open.',
+    'It detected the pet about 1–1.5 ft from the door, with the collar sending its ID 10 times a second. The panel took about 8 seconds to slide open.',
     'When an unknown animal was outside, the door stayed locked and the owner got an alert.',
     'We fixed noisy RSSI and false ultrasonic readings with moving averages, and fixed a bad sensor baseline by letting the door settle at startup.',
-    'We showed it working in a live demo to the ME 100 professor and GSIs.'
+    'Demonstrated the complete system, from pet detection to owner notification, to the ME 100 professor and teaching staff.'
   ],
   links: [['MicroPython code on GitHub', 'https://github.com/AngelLlamas/ME100-Smart-Pet-Door']]
 },
