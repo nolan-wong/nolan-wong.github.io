@@ -193,7 +193,8 @@ window.PROJECTS = [
   ],
   outcome: [
     'Cut total pipe length by 25% compared with the first layout.',
-    'Both sheets (P2.1.1 and P2.1.2) went into the design development set.'
+    'Both sheets (P2.1.1 and P2.1.2) went into the design development set.',
+    'Designed and sized the domestic water and sanitary waste piping to meet California Plumbing Code requirements.'
   ],
   links: [['Cold and hot water sheet (PDF)', 'assets/docs/SFO_Fitness_Center_DCW_DHW_Piping.pdf'], ['Waste and vent sheet (PDF)', 'assets/docs/SFO_Fitness_Center_Sanitary_Waste_Piping.pdf']]
 },
