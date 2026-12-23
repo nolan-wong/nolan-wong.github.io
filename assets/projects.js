@@ -217,10 +217,11 @@ window.PROJECTS = [
     { src: 'assets/img/heat-plate/tile.jpg', caption: '3D view of a heated plate', fit: 'contain' }
   ],
   design: [
-    'Split the plate into a 10 × 10 grid with fixed edge temperatures and a heat source.',
-    'Wrote matrix_distribute38 to set each interior point to the average of its four neighbors.',
-    'Wrote matrices_equiv to stop the loop once every point changed by less than 0.01 °C.',
-    'Wrote plate38 to run the loop and animate each step as a heat map.'
+    'Modeled the plate as a 10 × 10 grid of points and used the finite difference method, where each interior point’s steady-state temperature equals the average of its four neighbors.',
+    'Set fixed temperatures along the edges and placed a heat source on the plate to define the boundary conditions.',
+    'Chose an iterative averaging method instead of solving one large system of equations, which kept the code simple and made each step easy to animate.',
+    'Broke the program into three custom MATLAB functions so each one handled a single job: updating the grid, checking convergence and running the simulation.',
+    'Tested the program with different heat source positions and edge temperatures to make sure the results made physical sense, for example that heat always flowed from hot to cold.'
   ],
   outcome: [
     'With one heat source, the solution converged in 518 iterations.',
