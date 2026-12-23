@@ -61,16 +61,16 @@ window.PROJECTS = [
 },
 {
   id: 'landing-gear-test-rig',
-  title: 'Landing Gear Test Rig',
+  title: 'Modular Landing Gear Test Rig',
   meta: 'Cal Aero SAE, Mechanical Structures team, Aug 2026 to present',
-  summary: 'A rig that clamps the team’s landing gear to a Smith machine so we can measure how much load the gear can take.',
+  summary: 'A modular test rig that mounts the team’s landing gear to a Smith machine, so weight can be added to or removed from the bar to measure how much load the gear can take.',
   headline: 'Held 47 lb in testing, within 5% of the Ansys prediction',
-  tags: ['SolidWorks', 'Ansys', 'Hand Calculations', 'T-Slot Framing'],
+  tags: ['SolidWorks', 'Ansys', 'Hand Calculations', 'Load Testing'],
   cover: 'assets/img/landing-gear/smith-concept.jpg',
   card: [
-    'Calculated the landing impact force by hand to set a requirement: hold at least 35 to 60 lb.',
-    'Modeled the rig in SolidWorks from T-slot framing, a custom plate and bar, and U-bolt clamps.',
-    'Ran Ansys simulations of the rig and gear under load and found a safety factor of at least 2.8.'
+    'Designed a plate that attaches to the landing gear and a U-bolt lock that secures the plate and gear to the Smith machine bar.',
+    'Calculated landing impact force by hand to set a 35–60 lb load requirement, then ran Ansys simulations showing a safety factor of 2.8.',
+    'Load tested the gear to 47 lb with no permanent deformation; deflection matched Ansys within 5%.'
   ],
   gallery: [
     { src: 'assets/img/landing-gear/smith-concept.jpg', caption: 'Concept: the landing gear hangs from the middle of the Smith machine bar, and the bar and weights slide down the rails so the gear takes the load', fit: 'contain' },
@@ -81,11 +81,12 @@ window.PROJECTS = [
     { src: '', caption: 'Rig on the Smith machine (add a photo)' }
   ],
   design: [
-    'Calculated the impact force of a landing by hand, which set the requirement that the rig hold at least 35 to 60 lb.',
-    'Designed the rig to clamp the landing gear to a Smith machine bar, so the machine’s weights apply a known load.',
-    'Built the frame from T-slot extrusions and corner brackets so it can be taken apart and reused for new gear designs, with a custom plate and bar and U-bolts sized from the supplier’s load tables.',
+    'Calculated the impact force of a landing by hand, setting the requirement that the rig hold at least 35 to 60 lb.',
+    'Built the rig around a Smith machine, so weight plates can be added to or removed from the bar to change the load on the gear.',
+    'Designed a plate that attaches directly to the landing gear, and a U-bolt lock, sized from the supplier’s spec sheet, that secures the plate and gear to the bar.',
+    'Kept the rig modular, so different landing gear designs can be mounted and tested.',
     'Compared teammates’ designs on cost, build time and how easy they were to manufacture, and chose the easier-to-build design because manufacturing was the limiting factor.',
-    'Compared materials and picked ones suited to the loads before simulating.'
+    'Conducted material analysis to select rig materials before running simulations.'
   ],
   outcome: [
     'Ansys simulations of the rig and landing gear under load showed a safety factor of at least 2.8.',
