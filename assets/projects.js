@@ -86,7 +86,7 @@ window.PROJECTS = [
     'Designed a plate that attaches directly to the landing gear, and a U-bolt lock, sized from the supplier’s spec sheet, that secures the plate and gear to the bar.',
     'Kept the rig modular, so different landing gear designs can be mounted and tested.',
     'Compared teammates’ designs on cost, build time and how easy they were to manufacture, and chose the easier-to-build design because manufacturing was the limiting factor.',
-    'Conducted material analysis to select rig materials before running simulations.'
+    'Conducted material analysis to select rig materials.'
   ],
   outcome: [
     'Ansys simulations of the rig and landing gear under load showed a safety factor of at least 2.8.',
