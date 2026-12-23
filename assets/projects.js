@@ -91,7 +91,8 @@ window.PROJECTS = [
   outcome: [
     'Built a modular test rig that lets different landing gear designs attach quickly and easily.',
     'Gave the team a way to apply large loads to the landing gear and measure its deflection and deformation under repeated loading.',
-    'Manufactured the rig within a 2-month timeline, leaving the team time to test the landing gear before competition.'
+    'Manufactured the rig within a 2-month timeline, leaving the team time to test the landing gear before competition.',
+    'Simulated the landing gear under load in Ansys and compared it with physical tests on the rig up to 47 lb, with measured deflection matching Ansys within 5%; built the rig in 2 months with a safety factor of 2.8.'
   ],
   links: [['U-bolt spec sheet (PDF)', 'assets/docs/U_Bolt_Spec_Fig137.pdf']]
 },
