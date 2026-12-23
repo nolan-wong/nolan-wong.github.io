@@ -64,7 +64,7 @@ window.PROJECTS = [
   title: 'Modular Landing Gear Test Rig',
   meta: 'Cal Aero SAE, Mechanical Structures team, Aug 2026 to present',
   summary: 'A modular test rig that mounts the team’s landing gear to a Smith machine, so weight can be added to or removed from the bar to measure how much load the gear can take.',
-  headline: 'Held 47 lb in testing, within 5% of the Ansys prediction',
+  headline: 'Built a modular test rig that lets different landing gear designs attach quickly and easily',
   tags: ['SolidWorks', 'Ansys', 'Hand Calculations', 'Load Testing'],
   cover: 'assets/img/landing-gear/smith-concept.jpg',
   card: [
