@@ -89,10 +89,9 @@ window.PROJECTS = [
     'Conducted material analysis to select rig materials.'
   ],
   outcome: [
-    'Ansys simulations of the rig and landing gear under load showed a safety factor of at least 2.8.',
-    'Held about 47 lb on the Smith machine, above the 35 lb minimum requirement.',
-    'Deflected 0.8 in under 38 lb, a stiffness of about 48 lb/in, and returned to its original shape with no permanent deformation.',
-    'Measured deflection was within 5% of the Ansys prediction, validating the simulation model before further testing.'
+    'Built a modular test rig that lets different landing gear designs attach quickly and easily.',
+    'Gave the team a way to apply large loads to the landing gear and measure its deflection and deformation under repeated loading.',
+    'Manufactured the rig within a 2-month timeline, leaving the team time to test the landing gear before competition.'
   ],
   links: [['U-bolt spec sheet (PDF)', 'assets/docs/U_Bolt_Spec_Fig137.pdf']]
 },
