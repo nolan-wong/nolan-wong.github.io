@@ -225,7 +225,7 @@ window.PROJECTS = [
   ],
   outcome: [
     'With one heat source, the solution converged in 518 iterations.',
-    'The animation shows heat spreading from the source until the plate settles.'
+    'The animation shows heat spreading from the source until the plate reaches an equilibrium state.'
   ],
   links: [['Code on GitHub', 'https://github.com/nolan-wong/heat-conduction-simulator']]
 }
