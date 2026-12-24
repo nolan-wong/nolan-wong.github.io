@@ -132,6 +132,32 @@ var SITE = {
   // Contact buttons on the home page
   var cb = document.getElementById('contact-btns'); if (cb) cb.innerHTML = contactButtons();
 
+  // ----- Email links: also copy the address, since a mailto link does nothing
+  //       on computers with no email app set up -----
+  var toast;
+  function showToast(msg) {
+    if (!toast) { toast = document.createElement('div'); toast.className = 'toast'; toast.setAttribute('role', 'status'); document.body.appendChild(toast); }
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(showToast.t);
+    showToast.t = setTimeout(function () { toast.classList.remove('on'); }, 3000);
+  }
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function (ok, fail) {
+      var ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy') ? ok() : fail(); } catch (e) { fail(e); }
+      document.body.removeChild(ta);
+    });
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="mailto:"]');
+    if (!a) return;
+    var addr = decodeURIComponent(a.getAttribute('href').slice(7).split('?')[0]);
+    copyText(addr).then(function () { showToast('Email copied: ' + addr); }, function () { showToast('Email: ' + addr); });
+  });
+
   // ----- Fade sections in as you scroll -----
   var items = document.querySelectorAll('.rv');
   if ('IntersectionObserver' in window) {
