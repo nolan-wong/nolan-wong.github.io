@@ -7,7 +7,7 @@ var SITE = {
   email: 'nolan_wong@berkeley.edu',
   linkedin: 'https://www.linkedin.com/in/nolan-wong',   // paste your LinkedIn URL here, e.g. 'https://www.linkedin.com/in/your-name/'
   github: 'https://github.com/nolan-wong',
-  resumePdf: 'assets/Nolan_Wong_Resume.pdf?v=202612222344'   // put your resume PDF in the assets folder with this name
+  resumePdf: 'assets/Nolan_Wong_Resume.pdf?v=202612241450'   // put your resume PDF in the assets folder with this name
 };
 
 (function () {
